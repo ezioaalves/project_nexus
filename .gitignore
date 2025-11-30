@@ -1,0 +1,24 @@
+# AI & Temporary Files
+.gemini/
+GEMINI.md
+Session_Summary.md
+task.md
+implementation_plan.md
+walkthrough.md
+progresso.md
+app_logs.txt
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Build
+target/
+build/
+
+# Frontend & Misc
+nexus-frontdoor/
+Frontend-Requirements.md
+.obsidian/
